@@ -6,6 +6,7 @@
 !ftrace_helper.h
 !Makefile
 !.gitignore
+!README.md
 
 # Also ignore common build artifacts just in case
 *.o
