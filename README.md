@@ -33,4 +33,4 @@ D4LT0N <resd4lt0n@gmail.com>
 
 > **Warning:** This is malicious PoC code. It can crash the kernel and compromise
 > the system. Only test in an isolated, disposable VM.
-> project still upgrading.
+> project still in progress.
