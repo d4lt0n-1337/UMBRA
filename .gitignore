@@ -1,0 +1,20 @@
+# Ignore everything by default
+*
+
+# Keep only the project source files
+!hook.c
+!ftrace_helper.h
+!Makefile
+!.gitignore
+
+# Also ignore common build artifacts just in case
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.order
+*.symvers
+*.markers
+*.cmd
+.tmp_versions/
